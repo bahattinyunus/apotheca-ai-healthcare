@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🩺 Apotheca AI: Otonom Sağlık ve İlaç Dağıtım Sistemi (OSİDS)
 
 ![Apotheca AI Banner](assets/banner.png)
